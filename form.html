@@ -2,12 +2,27 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <title>Form Pendaftaran</title>
 </head>
 <body>
-Lorem ipsum dolor sit amet consectetur adipisicing elit. Rem suscipit exercitationem ut, autem quos similique omnis maiores eaque! Possimus fugit esse deserunt exercitationem consequuntur voluptatum ratione in blanditiis eveniet nihil?
+    <h2>Form Pendaftaran Anggota</h2>
+    
+    <form id="pendaftaranForm">
+        <input type="text" id="nama" placeholder="Nama Lengkap" required><br><br>
+        <input type="email" id="email" placeholder="Email" required><br><br>
+        <select id="minat">
+            <option value="Web Development">Web Development</option>
+            <option value="Data Science">Data Science</option>
+        </select><br><br>
+        <button type="submit">Submit</button>
+    </form>
 
- <button  onclick="window.location.href='index.html'">Kembali Ke Menu Utama</button>
+    <div id="pesan"></div>
+    
+    <br>
+    <button onclick="window.location.href='index.html'">Kembali ke Home</button>
+
+    <script src="script.js"></script>
 </body>
 </html>
